@@ -1,3 +1,4 @@
+# One-line mom text: writes the entry line to entry.txt.
 from pathlib import Path
 
 LINE = (
